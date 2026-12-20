@@ -20,7 +20,7 @@ Been gaming since i was 6, which pretty much got me into tech and caring way too
 
 ## 🎮 outside of code
 
-gaming since i was 6, watching anime (Mob Psycho 100, AoT, Vinland Saga)
+Gaming and watching anime (Mob Psycho 100, AoT, Vinland Saga)
 
 ## 🔗 links
 
