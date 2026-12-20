@@ -1,4 +1,4 @@
-# hey, i'm krish
+# Hey, I'm Krish 👋
 
 CS student at Wilfrid Laurier University 📍 Waterloo, Ontario
 
