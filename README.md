@@ -6,7 +6,7 @@ Been gaming since i was 6, which pretty much got me into tech and caring way too
 
 ## what i've been building
 
-**StudioLite** -- lightweight GPU screen recorder and zero-disk replay buffer for Windows. built it because i was tired of choppy 60 fps recordings in OBS compared to ShadowPlay. uses way less RAM, CPU, GPU, and disk. Rust, DX12, NVENC.
+**[StudioLite](https://github.com/KrishTday/StudioLite)** -- lightweight GPU screen recorder and zero-disk replay buffer for Windows. built it because i was tired of choppy 60 fps recordings in OBS compared to ShadowPlay. uses way less RAM, CPU, GPU, and disk. Rust, DX12, NVENC.
 
 **[Cutmark](https://github.com/KrishTday/Cutmark)** -- browser-based video editor for splitting clips, trimming, live color grading, framing guides, and local MP4 export. Next.js, TypeScript, WebCodecs, FFmpeg.
 
