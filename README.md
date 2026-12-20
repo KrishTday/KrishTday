@@ -4,7 +4,7 @@ CS student at Wilfrid Laurier University 📍 Waterloo, Ontario
 
 Been gaming since i was 6, which pretty much got me into tech and caring way too much about smooth frame rates. nowadays i mostly just like turning random ideas into real apps and learning new stuff as i go.
 
-## what i've been building
+## 🔨 what i've been building
 
 **[StudioLite](https://github.com/KrishTday/StudioLite)** -- lightweight GPU screen recorder and zero-disk replay buffer for Windows. built it because i was tired of choppy 60 fps recordings in OBS compared to ShadowPlay. uses way less RAM, CPU, GPU, and disk. Rust, DX12, NVENC.
 
@@ -14,14 +14,14 @@ Been gaming since i was 6, which pretty much got me into tech and caring way too
 
 **[Momentum-Stock-Scanner](https://github.com/KrishTday/Momentum-Stock-Scanner)** -- screens for low-float, high relative-volume breakouts via Polygon.io and Finnhub, with a built-in simulated mode and breakout sparklines. React, Vite.
 
-## tools i use
+## 🛠 tools i use
 
 `Rust` `TypeScript` `JavaScript` `Java` `Python` `C++` `React` `Next.js` `Vite` `SQLite` `FFmpeg` `Docker` `AWS` `Git`
 
-## outside of code
+## 🎮 outside of code
 
 gaming since i was 6, watching anime (Mob Psycho 100, AoT, Vinland Saga)
 
-## links
+## 🔗 links
 
 [linkedin](https://www.linkedin.com/in/krishtday/) · [x](https://x.com/KrishTday) · [github](https://github.com/KrishTday)
