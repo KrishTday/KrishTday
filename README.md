@@ -1,8 +1,8 @@
 # hey, i'm krish
 
-CS student at Wilfrid Laurier University · Toronto, Ontario
+CS student at Wilfrid Laurier University 📍 Waterloo, Ontario
 
-been gaming since i was 6, which pretty much got me into tech and caring way too much about smooth frame rates. nowadays i mostly just like turning random ideas into real apps and learning new stuff as i go.
+Been gaming since i was 6, which pretty much got me into tech and caring way too much about smooth frame rates. nowadays i mostly just like turning random ideas into real apps and learning new stuff as i go.
 
 ## what i've been building
 
@@ -20,7 +20,7 @@ been gaming since i was 6, which pretty much got me into tech and caring way too
 
 ## outside of code
 
-gaming since i was 6, watching anime (Mob Psycho 100, AoT, Vinland Saga), and listening to music late at night
+gaming since i was 6, watching anime (Mob Psycho 100, AoT, Vinland Saga)
 
 ## links
 
